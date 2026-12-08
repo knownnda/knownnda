@@ -44,6 +44,18 @@
 
 ---
 
+## My Koi
+
+<div align="center">
+
+<a href="https://github.com/yalongwastaken/git-koi">
+  <img src="koi/koi.gif" width="256" alt="My koi" />
+</a>
+
+</div>
+
+---
+
 ## Connect
 
 <div align="center">
